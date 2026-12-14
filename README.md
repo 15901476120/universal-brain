@@ -168,3 +168,6 @@ If you use Universal Brain Model, its code or its weights, please cite:
 ## License
 
 Code: [MIT](https://github.com/facebookresearch/universal-brain/blob/main/LICENSE). Weights: [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) (non-commercial use).
+
+## change in December 14, 2026
+Brain model use in EEG, MEG, fMRI, and other research area. 
